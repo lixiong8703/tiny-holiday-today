@@ -1,4 +1,5 @@
 // Name a Tiny Holiday for Today — make.fun entry.
+// Gate: entry.txt must be UTF-8, a single line of 1-140 characters.
 //
 // An invented holiday for an object nobody celebrates: the chair that
 // holds your clothes. The ritual is honest about itself — hang up
